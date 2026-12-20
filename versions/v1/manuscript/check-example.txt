@@ -1,0 +1,6 @@
+Parameters: m = 3, n = 2.
+Basis: 39 labels; positive-degree dimensions: (13, 12, 13, 1).
+Commutativity and grading: 1521 basis pairs; associativity: 59319 basis triples.
+Dimensions: V = 13, V^2 = 12.
+The 13-by-13 pairing V x V^3 -> V^4 is a permutation matrix.
+Therefore Ann_V(V^2) = 0 and dim(V/Ann_V(V^2)) = 13 > 12 = dim(V^2).

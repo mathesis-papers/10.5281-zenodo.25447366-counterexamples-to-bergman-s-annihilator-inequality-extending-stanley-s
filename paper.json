@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 70927,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "a54d93170cb9d6cc24aae56d604baff2e6bbfd8523f97b94882109b3b3bc2528",
+      "sha256": "a54d93170cb9d6cc24aae56d604baff2e6bbfd8523f97b94882109b3b3bc2528"
+    },
+    "source": {
+      "bytes": 8923,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "47684b274b764081bdb65eaa1dae98f88d04b71e7075918be88601dcf6e297db",
+      "sha256": "47684b274b764081bdb65eaa1dae98f88d04b71e7075918be88601dcf6e297db"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Bergman's Question 23 (§6, Eq. (22), p. 12 of arXiv:1206.0326v2) in the negative over every field and at every exponent n ≥ 2 by extending Stanley's idealization (Example 4.3). At each fixed n ≥ 2 the ratio of the quotient dimension to dim_F V^n is unbounded. If dim_F V^(n+1) = k ≥ 2 is fixed, the sharp universal factor is k, already among examples with V^(n+2) = 0. For standard graded Artinian Gorenstein algebras we identify the inequality below the socle degree with a comparison of Hilbert-function values.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "8cdf6d1b0a411ad4cc4ff91bf2db3228ef53fe60",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/8cdf6d1b0a411ad4cc4ff91bf2db3228ef53fe60/D5/S0/Certificates/Algebra/BergmanQuestion23Refutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 70927,
+      "sha256": "a54d93170cb9d6cc24aae56d604baff2e6bbfd8523f97b94882109b3b3bc2528",
+      "url": "/api/v1/collected-papers/bergman-question23/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T10:32:33.808657060Z",
+    "record": "bergman-question23",
+    "repository_name": "10.5281-zenodo.25447366-counterexamples-to-bergman-s-annihilator-inequality-extending-stanley-s",
+    "source": {
+      "bytes": 8923,
+      "sha256": "47684b274b764081bdb65eaa1dae98f88d04b71e7075918be88601dcf6e297db",
+      "url": "/api/v1/collected-papers/bergman-question23/files/source?version=1"
+    },
+    "title": "Counterexamples to Bergman's annihilator inequality extending Stanley's idealization",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T10:32:33.808657060Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "bergman-question23"
+  }
+}

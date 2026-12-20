@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:bergman-question23:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "8cdf6d1b0a411ad4cc4ff91bf2db3228ef53fe60",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8cdf6d1b0a411ad4cc4ff91bf2db3228ef53fe60/D5/S0/Certificates/Algebra/BergmanQuestion23Refutation.lean"
+      },
+      "lineage": "collected:bergman-question23:s1",
+      "macros": {
+        "\\ann": "\\operatorname{Ann}",
+        "\\dual": "^{\\vee}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bergman-question23",
+      "scope": "in_scope",
+      "statement": "For every field $F$ and integers $m\\ge3$ and $n\\ge2$, there exist a finite-dimensional commutative $F$-algebra $R$ and a subspace $V$ with $R^{n+3}=0$ and $\\ann_V(V^n)=0$, such that\n\\begin{align*}\n \\dim_F R &= 2\\binom{m+n+1}{n+1}-1,\\\\\n \\dim_F(V/\\ann_V(V^n)) = \\dim_F V &= m+\\binom{m+n}{n+1},\\\\\n \\dim_F V^n &= \\binom{m+n-1}{n}+\\binom{m+1}{2}.\n\\end{align*}\nThe quotient dimension exceeds the product-space dimension by\n$\\binom{m+n-1}{n+1}-\\binom{m}{2}\\ge\\binom{m}{3}>0$, and their ratio is at least $(m+n)/(2(n+1))$. Thus no finite constant multiplying $\\dim_F V^n$ gives a universal upper bound at any fixed $n\\ge2$, even over a fixed field.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to Bergman's annihilator inequality extending Stanley's idealization",
+      "toolchain": null,
+      "version": 1,
+      "work": "bergman-question23"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:bergman-question23:1:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "8cdf6d1b0a411ad4cc4ff91bf2db3228ef53fe60",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8cdf6d1b0a411ad4cc4ff91bf2db3228ef53fe60/D5/S0/Certificates/Algebra/BergmanQuestion23Refutation.lean"
+      },
+      "lineage": "collected:bergman-question23:s2",
+      "macros": {
+        "\\ann": "\\operatorname{Ann}",
+        "\\dual": "^{\\vee}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bergman-question23",
+      "scope": "in_scope",
+      "statement": "For any field and any $V$ as above, write $k=\\dim_F V^{n+1}$. Then\n\\[\n\\dim_F(V/\\ann_V(V^n))\\le k\\dim_F V^n.\n\\]\nFor every fixed $n\\ge2$ and $k\\ge2$, the factor $k$ is sharp even if $R=\\bigoplus_{d=1}^{n+1} V^d$ and $R^{n+2}=0$. In this class, the ratio approaches $k$ from below in examples with zero relative annihilator. The nilpotence index $n+2$ is the smallest possible for a counterexample to the original inequality.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to Bergman's annihilator inequality extending Stanley's idealization",
+      "toolchain": null,
+      "version": 1,
+      "work": "bergman-question23"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:bergman-question23:1:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "8cdf6d1b0a411ad4cc4ff91bf2db3228ef53fe60",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8cdf6d1b0a411ad4cc4ff91bf2db3228ef53fe60/D5/S0/Certificates/Algebra/BergmanQuestion23Refutation.lean"
+      },
+      "lineage": "collected:bergman-question23:s3",
+      "macros": {
+        "\\ann": "\\operatorname{Ann}",
+        "\\dual": "^{\\vee}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bergman-question23",
+      "scope": "in_scope",
+      "statement": "Let $A=\\bigoplus_{j=0}^s A_j$ be a finite-dimensional standard graded commutative $F$-algebra with $A_0=F$, $s\\ge1$, and socle $A_s$ of dimension one. Here standard graded means generated as an algebra by $A_1$, and the socle is the annihilator of $A_{>0}$ in $A$. Set $V=A_1$ and $h_j=\\dim_F A_j$. For $1\\le d<s$, one has $V^d=A_d$ and $\\ann_V(V^d)=0$, so Bergman's inequality at $d$ is exactly $h_1\\le h_d$. If $s\\ge2$, equality holds at $d=s-1$. For $d\\ge s$, the quotient has dimension zero.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to Bergman's annihilator inequality extending Stanley's idealization",
+      "toolchain": null,
+      "version": 1,
+      "work": "bergman-question23"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:bergman-question23:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "8cdf6d1b0a411ad4cc4ff91bf2db3228ef53fe60",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8cdf6d1b0a411ad4cc4ff91bf2db3228ef53fe60/D5/S0/Certificates/Algebra/BergmanQuestion23Refutation.lean"
+      },
+      "lineage": "collected:bergman-question23:s4",
+      "macros": {
+        "\\ann": "\\operatorname{Ann}",
+        "\\dual": "^{\\vee}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "bergman-question23",
+      "scope": "in_scope",
+      "statement": "For the idealization in Theorem~\\ref{thm:main}, write $s=n+2$. Bergman's inequality for this single pair $(R,V)$ fails precisely at $2\\le d\\le s-2$. Thus for a prescribed exponent $n\\ge2$, the example attains the smallest possible socle degree among standard graded Artinian Gorenstein examples with $V=A_1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to Bergman's annihilator inequality extending Stanley's idealization",
+      "toolchain": null,
+      "version": 1,
+      "work": "bergman-question23"
+    }
+  ]
+}

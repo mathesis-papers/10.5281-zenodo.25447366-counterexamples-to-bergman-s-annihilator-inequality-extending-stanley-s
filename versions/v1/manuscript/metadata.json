@@ -1,0 +1,15 @@
+{
+  "id": "bergman-question23",
+  "revision": 1,
+  "problem_ids": ["bergman-question23"],
+  "topic": "Bergman's Question 23 on the relative annihilator of a mixed product space",
+  "title": "Counterexamples to Bergman's annihilator inequality extending Stanley's idealization",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We answer Bergman's Question 23 (§6, Eq. (22), p. 12 of arXiv:1206.0326v2) in the negative over every field and at every exponent n ≥ 2 by extending Stanley's idealization (Example 4.3). At each fixed n ≥ 2 the ratio of the quotient dimension to dim_F V^n is unbounded. If dim_F V^(n+1) = k ≥ 2 is fixed, the sharp universal factor is k, already among examples with V^(n+2) = 0. For standard graded Artinian Gorenstein algebras we identify the inequality below the socle degree with a comparison of Hilbert-function values.",
+  "summary": "Lean's family proves the single-dual dimension formulas, vanishing of the relative annihilator and unbounded ratios in the monomial coefficient model. The declaration result negates the universal inequality. The sharp factor at fixed next-product dimension, the Gorenstein Hilbert-function comparison and the module-length version have written proofs. A finite basis calculation covers three variables and exponent two in the single-dual example.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/8cdf6d1b0a411ad4cc4ff91bf2db3228ef53fe60/D5/S0/Certificates/Algebra/BergmanQuestion23Refutation.lean"
+}
